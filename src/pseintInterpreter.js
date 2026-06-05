@@ -215,10 +215,6 @@ function evaluateExpression(expression, variables) {
   const scope = { ...BUILTIN_FUNCTIONS, ...variables };
   const names = Object.keys(scope);
   const values = Object.values(scope);
-function evaluateExpression(expression, variables) {
-  const translated = pseintToJavaScriptExpression(expression);
-  const names = Object.keys(variables);
-  const values = Object.values(variables);
 
   try {
     // eslint-disable-next-line no-new-func

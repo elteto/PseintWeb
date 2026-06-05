@@ -210,8 +210,10 @@ h3 {
 
 .code-layer {
   position: absolute;
+  z-index: 1;
   inset: 0 0 0 56px;
   overflow: hidden;
+  color: var(--text);
   pointer-events: none;
 }
 
@@ -228,9 +230,9 @@ h3 {
 
 #codeEditor {
   grid-column: 2;
-  z-index: 1;
+  z-index: 2;
   resize: none;
-  color: transparent;
+  color: rgba(229, 238, 252, 0.28);
   caret-color: var(--text);
   background: transparent;
   outline: none;
@@ -238,7 +240,7 @@ h3 {
 }
 
 #codeEditor::selection {
-  color: transparent;
+  color: rgba(229, 238, 252, 0.72);
   background: rgba(56, 189, 248, 0.28);
 }
 
