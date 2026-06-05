@@ -161,6 +161,11 @@ h3 {
   border-color: rgba(56, 189, 248, 0.4);
 }
 
+.badge--waiting {
+  color: var(--warning);
+  border-color: rgba(245, 158, 11, 0.44);
+}
+
 .badge--success {
   color: var(--success);
   border-color: rgba(34, 197, 94, 0.4);
@@ -267,6 +272,7 @@ h3 {
 }
 
 .field,
+.input-prompt,
 .runner-actions,
 .console,
 .tips {
@@ -278,7 +284,8 @@ h3 {
   gap: 0.5rem;
 }
 
-.field textarea {
+.field textarea,
+.prompt-row input {
   width: 100%;
   border: 1px solid var(--border);
   border-radius: 18px;
@@ -286,7 +293,23 @@ h3 {
   color: var(--text);
   background: rgba(2, 6, 23, 0.68);
   outline: none;
+}
+
+.field textarea {
   resize: vertical;
+}
+
+.input-prompt {
+  border: 1px solid rgba(56, 189, 248, 0.26);
+  border-radius: 22px;
+  padding: 1rem;
+  background: rgba(14, 165, 233, 0.08);
+}
+
+.prompt-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.65rem;
 }
 
 .console {
@@ -355,5 +378,9 @@ code {
   .editor-shell {
     min-height: 520px;
     max-height: none;
+  }
+
+  .prompt-row {
+    grid-template-columns: 1fr;
   }
 }

@@ -19,6 +19,7 @@
         <label class="button button--ghost" for="fileInput">Cargar código</label>
         <input id="fileInput" type="file" accept=".psc,.txt,.pseint,text/plain" hidden />
         <button id="exampleButton" class="button button--ghost" type="button">Restaurar ejemplo</button>
+        <button id="stepButton" class="button button--ghost" type="button">↪ Paso a paso</button>
         <button id="runButton" class="button" type="button">▶ Ejecutar</button>
       </div>
     </header>
@@ -28,7 +29,7 @@
         <div class="panel__header">
           <div>
             <h2 id="editorTitle">Editor</h2>
-            <p>Soporta estructuras básicas: Escribir, Leer, Si, Mientras y Para.</p>
+            <p>Soporta Escribir, Leer, Dimension, Si, Segun, Mientras, Repetir y Para.</p>
           </div>
           <span id="fileName" class="badge">ejemplo.psc</span>
         </div>
@@ -48,17 +49,20 @@
         <div class="panel__header">
           <div>
             <h2 id="runnerTitle">Ejecución</h2>
-            <p>Agrega entradas para cada instrucción Leer, una por línea.</p>
+            <p>La consola pedirá los datos justo cuando el programa ejecute una instrucción Leer.</p>
           </div>
           <span id="statusBadge" class="badge badge--ready">Listo</span>
         </div>
 
-        <label class="field">
-          <span>Entradas de prueba</span>
-          <textarea id="inputData" rows="5" spellcheck="false">Ada Lovelace
-8
-9.5</textarea>
-        </label>
+        <div id="inputPrompt" class="input-prompt" hidden>
+          <label class="field" for="consoleInput">
+            <span>Entrada solicitada para <strong id="promptVariable"></strong></span>
+            <div class="prompt-row">
+              <input id="consoleInput" type="text" autocomplete="off" placeholder="Escribe el valor y presiona Enter" />
+              <button id="sendInputButton" class="button" type="button">Enviar</button>
+            </div>
+          </label>
+        </div>
 
         <div class="runner-actions">
           <button id="clearOutputButton" class="button button--ghost" type="button">Limpiar consola</button>
@@ -76,6 +80,8 @@
           <h3>Atajos y notas</h3>
           <ul>
             <li><kbd>Ctrl</kbd> + <kbd>Enter</kbd> ejecuta el programa.</li>
+            <li>“Paso a paso” avanza una instrucción por clic.</li>
+            <li>Cuando aparece <code>Leer</code>, escribe el valor en la consola y pulsa <kbd>Enter</kbd>.</li>
             <li>Los comentarios con <code>//</code> se ignoran.</li>
             <li>Para ciclos infinitos se detiene en 10.000 pasos.</li>
           </ul>

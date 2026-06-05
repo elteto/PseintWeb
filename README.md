@@ -6,9 +6,9 @@ Aplicación web estática para escribir, cargar y ejecutar pseudocódigo con sin
 
 - Editor con resaltado de palabras clave, cadenas, números, operadores y comentarios.
 - Carga de archivos `.psc`, `.txt` o texto plano desde el navegador.
-- Consola lateral para ejecutar el programa y visualizar la salida.
-- Entradas de prueba para instrucciones `Leer`, una por línea.
-- Intérprete en JavaScript para instrucciones comunes: `Definir`, `Leer`, `Escribir`, asignaciones, `Si/Sino`, `Mientras` y `Para`.
+- Consola lateral interactiva para ejecutar el programa, visualizar la salida y responder instrucciones `Leer` cuando el programa las solicite.
+- Ejecución completa o paso a paso para inspeccionar cada instrucción.
+- Intérprete en JavaScript para instrucciones PSeInt frecuentes: `Definir`, `Dimension`, `Leer`, `Escribir`, asignaciones, `Si/Sino`, `Segun`, `Mientras`, `Repetir`, `Para`, `Limpiar/Borrar Pantalla`, `Esperar` y funciones predefinidas matemáticas/de cadenas.
 
 ## Uso local
 
